@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-28T17:20:02.631411+00:00",
+  "generado": "2026-11-29T00:57:22.196113+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -114,18 +114,8 @@
       }
     ],
     "costo_por_region": {
-      "Metropolitana": {
-        "monto": 89700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Valparaíso": {
-        "monto": 89700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Maule": {
-        "monto": 85500,
+      "Biobío": {
+        "monto": 86670,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
@@ -134,13 +124,18 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Ñuble": {
-        "monto": 59940,
+      "Maule": {
+        "monto": 85500,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Biobío": {
-        "monto": 86670,
+      "Valparaíso": {
+        "monto": 89700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Ñuble": {
+        "monto": 59940,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
@@ -151,6 +146,11 @@
       },
       "Coquimbo": {
         "monto": 86700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Metropolitana": {
+        "monto": 89700,
         "productos_con_precio": 9,
         "productos_totales": 13
       }
@@ -227,10 +227,6 @@
     "semanal": {
       "costo_total": 134923,
       "historial": [
-        {
-          "fecha": "2026-08-30",
-          "valor": 137143
-        },
         {
           "fecha": "2026-08-31",
           "valor": 137143
@@ -586,6 +582,10 @@
         {
           "fecha": "2026-11-28",
           "valor": 134923
+        },
+        {
+          "fecha": "2026-11-29",
+          "valor": 134923
         }
       ]
     },
@@ -609,10 +609,6 @@
     "mensual": {
       "costo_total": 756686,
       "historial": [
-        {
-          "fecha": "2026-08-30",
-          "valor": 766298
-        },
         {
           "fecha": "2026-08-31",
           "valor": 766298
@@ -967,6 +963,10 @@
         },
         {
           "fecha": "2026-11-28",
+          "valor": 756686
+        },
+        {
+          "fecha": "2026-11-29",
           "valor": 756686
         }
       ]
