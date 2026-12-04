@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-04T10:33:00.840147+00:00",
+  "generado": "2026-12-04T16:36:13.773472+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -114,18 +114,18 @@
       }
     ],
     "costo_por_region": {
+      "Biobío": {
+        "monto": 86670,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
       "Coquimbo": {
-        "monto": 86700,
+        "monto": 89700,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
       "Metropolitana": {
         "monto": 89700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Biobío": {
-        "monto": 86670,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
@@ -135,12 +135,12 @@
         "productos_totales": 13
       },
       "Ñuble": {
-        "monto": 59940,
+        "monto": 103500,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Valparaíso": {
-        "monto": 89700,
+      "Maule": {
+        "monto": 85500,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
@@ -149,13 +149,13 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Maule": {
-        "monto": 85500,
+      "Valparaíso": {
+        "monto": 89700,
         "productos_con_precio": 9,
         "productos_totales": 13
       }
     },
-    "costo_alimentos": 84176,
+    "costo_alimentos": 89996,
     "productos_con_precio": 9,
     "productos_totales": 13,
     "bencina": {
@@ -225,7 +225,7 @@
       "costo_semana": 14597
     },
     "semanal": {
-      "costo_total": 134923,
+      "costo_total": 140743,
       "historial": [
         {
           "fecha": "2026-09-05",
@@ -585,7 +585,7 @@
         },
         {
           "fecha": "2026-12-04",
-          "valor": 134923
+          "valor": 140743
         }
       ]
     },
@@ -607,7 +607,7 @@
       "costo_semana": 7950
     },
     "mensual": {
-      "costo_total": 756686,
+      "costo_total": 781886,
       "historial": [
         {
           "fecha": "2026-09-05",
@@ -967,7 +967,7 @@
         },
         {
           "fecha": "2026-12-04",
-          "valor": 756686
+          "valor": 781886
         }
       ]
     }
