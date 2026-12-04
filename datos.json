@@ -1,17 +1,17 @@
 {
-  "generado": "2026-12-03T20:24:40.767885+00:00",
+  "generado": "2026-12-04T10:33:00.840147+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41460.56,
-      "fecha": "2026-12-03T03:00:00.000Z"
+      "valor": 41467.45,
+      "fecha": "2026-12-04T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
       "unidad": "Pesos",
-      "valor": 1024.61,
-      "fecha": "2026-12-03T03:00:00.000Z"
+      "valor": 1026.1,
+      "fecha": "2026-12-04T03:00:00.000Z"
     },
     "utm": {
       "nombre": "Unidad Tributaria Mensual (UTM)",
@@ -114,17 +114,12 @@
       }
     ],
     "costo_por_region": {
+      "Coquimbo": {
+        "monto": 86700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
       "Metropolitana": {
-        "monto": 89700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Arica y Parinacota": {
-        "monto": 89700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Valparaíso": {
         "monto": 89700,
         "productos_con_precio": 9,
         "productos_totales": 13
@@ -134,18 +129,23 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Coquimbo": {
-        "monto": 86700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Los Lagos": {
-        "monto": 85500,
+      "Arica y Parinacota": {
+        "monto": 89700,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
       "Ñuble": {
         "monto": 59940,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Valparaíso": {
+        "monto": 89700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Los Lagos": {
+        "monto": 85500,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
@@ -228,10 +228,6 @@
       "costo_total": 134923,
       "historial": [
         {
-          "fecha": "2026-09-04",
-          "valor": 133247
-        },
-        {
           "fecha": "2026-09-05",
           "valor": 133247
         },
@@ -585,6 +581,10 @@
         },
         {
           "fecha": "2026-12-03",
+          "valor": 134923
+        },
+        {
+          "fecha": "2026-12-04",
           "valor": 134923
         }
       ]
@@ -610,10 +610,6 @@
       "costo_total": 756686,
       "historial": [
         {
-          "fecha": "2026-09-04",
-          "valor": 749429
-        },
-        {
           "fecha": "2026-09-05",
           "valor": 749429
         },
@@ -967,6 +963,10 @@
         },
         {
           "fecha": "2026-12-03",
+          "valor": 756686
+        },
+        {
+          "fecha": "2026-12-04",
           "valor": 756686
         }
       ]
