@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-06T02:05:19.415391+00:00",
+  "generado": "2026-12-06T16:45:25.208751+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41474.35,
-      "fecha": "2026-12-05T03:00:00.000Z"
+      "valor": 41481.24,
+      "fecha": "2026-12-06T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
@@ -114,8 +114,18 @@
       }
     ],
     "costo_por_region": {
-      "Metropolitana": {
+      "Arica y Parinacota": {
         "monto": 89700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Maule": {
+        "monto": 85500,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Ñuble": {
+        "monto": 103500,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
@@ -129,23 +139,13 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Maule": {
-        "monto": 85500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Arica y Parinacota": {
+      "Metropolitana": {
         "monto": 89700,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
       "Coquimbo": {
         "monto": 89700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Ñuble": {
-        "monto": 103500,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
