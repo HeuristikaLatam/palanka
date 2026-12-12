@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-11T10:48:51.977972+00:00",
+  "generado": "2026-12-12T01:04:12.915856+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -114,28 +114,8 @@
       }
     ],
     "costo_por_region": {
-      "Maule": {
-        "monto": 85500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Ñuble": {
-        "monto": 103500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Valparaíso": {
-        "monto": 89700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
       "Metropolitana": {
         "monto": 89700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Biobío": {
-        "monto": 86670,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
@@ -149,13 +129,33 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
+      "Maule": {
+        "monto": 86700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Ñuble": {
+        "monto": 59700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
       "Arica y Parinacota": {
         "monto": 89700,
         "productos_con_precio": 9,
         "productos_totales": 13
+      },
+      "Valparaíso": {
+        "monto": 101700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Biobío": {
+        "monto": 86670,
+        "productos_con_precio": 9,
+        "productos_totales": 13
       }
     },
-    "costo_alimentos": 89996,
+    "costo_alimentos": 86171,
     "productos_con_precio": 9,
     "productos_totales": 13,
     "bencina": {
@@ -225,12 +225,8 @@
       "costo_semana": 14597
     },
     "semanal": {
-      "costo_total": 140743,
+      "costo_total": 136918,
       "historial": [
-        {
-          "fecha": "2026-09-12",
-          "valor": 137143
-        },
         {
           "fecha": "2026-09-13",
           "valor": 137143
@@ -586,6 +582,10 @@
         {
           "fecha": "2026-12-11",
           "valor": 140743
+        },
+        {
+          "fecha": "2026-12-12",
+          "valor": 136918
         }
       ]
     },
@@ -607,12 +607,8 @@
       "costo_semana": 7950
     },
     "mensual": {
-      "costo_total": 781886,
+      "costo_total": 765324,
       "historial": [
-        {
-          "fecha": "2026-09-12",
-          "valor": 766298
-        },
         {
           "fecha": "2026-09-13",
           "valor": 766298
@@ -968,6 +964,10 @@
         {
           "fecha": "2026-12-11",
           "valor": 781886
+        },
+        {
+          "fecha": "2026-12-12",
+          "valor": 765324
         }
       ]
     }
