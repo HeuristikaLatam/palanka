@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-12T02:07:47.599780+00:00",
+  "generado": "2026-12-12T10:23:06.514026+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41517.96,
-      "fecha": "2026-12-11T03:00:00.000Z"
+      "valor": 41525.97,
+      "fecha": "2026-12-12T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
@@ -124,23 +124,8 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Valparaíso": {
-        "monto": 101700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Maule": {
-        "monto": 86700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
       "Ñuble": {
         "monto": 59700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Biobío": {
-        "monto": 86670,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
@@ -149,8 +134,23 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
+      "Valparaíso": {
+        "monto": 101700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
       "Metropolitana": {
         "monto": 89700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Biobío": {
+        "monto": 86670,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Maule": {
+        "monto": 86700,
         "productos_con_precio": 9,
         "productos_totales": 13
       }
