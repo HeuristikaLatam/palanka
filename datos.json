@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-12T23:33:44.374823+00:00",
+  "generado": "2026-12-13T00:51:14.983120+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -114,18 +114,8 @@
       }
     ],
     "costo_por_region": {
-      "Metropolitana": {
-        "monto": 89700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Valparaíso": {
-        "monto": 101700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Arica y Parinacota": {
-        "monto": 89700,
+      "Biobío": {
+        "monto": 86670,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
@@ -134,8 +124,8 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Biobío": {
-        "monto": 86670,
+      "Valparaíso": {
+        "monto": 101700,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
@@ -144,7 +134,17 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
+      "Metropolitana": {
+        "monto": 89700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
       "Coquimbo": {
+        "monto": 89700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Arica y Parinacota": {
         "monto": 89700,
         "productos_con_precio": 9,
         "productos_totales": 13
@@ -227,10 +227,6 @@
     "semanal": {
       "costo_total": 136918,
       "historial": [
-        {
-          "fecha": "2026-09-13",
-          "valor": 137143
-        },
         {
           "fecha": "2026-09-14",
           "valor": 137143
@@ -586,6 +582,10 @@
         {
           "fecha": "2026-12-12",
           "valor": 136918
+        },
+        {
+          "fecha": "2026-12-13",
+          "valor": 136918
         }
       ]
     },
@@ -609,10 +609,6 @@
     "mensual": {
       "costo_total": 765324,
       "historial": [
-        {
-          "fecha": "2026-09-13",
-          "valor": 766298
-        },
         {
           "fecha": "2026-09-14",
           "valor": 766298
@@ -967,6 +963,10 @@
         },
         {
           "fecha": "2026-12-12",
+          "valor": 765324
+        },
+        {
+          "fecha": "2026-12-13",
           "valor": 765324
         }
       ]
