@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-14T09:21:18.847853+00:00",
+  "generado": "2026-12-15T04:18:50.386992+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -29,8 +29,8 @@
   "tasa_hipotecaria": {
     "nombre": "Tasa hipotecaria promedio referencial (TIP)",
     "unidad": "Porcentaje",
-    "valor": 4.44,
-    "fecha": "2026-11-14"
+    "valor": 4.52,
+    "fecha": "2026-12-15"
   },
   "kanasta_palanka": {
     "productos": [
@@ -114,6 +114,21 @@
       }
     ],
     "costo_por_region": {
+      "Valparaíso": {
+        "monto": 101700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Coquimbo": {
+        "monto": 89700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Metropolitana": {
+        "monto": 89700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
       "Los Lagos": {
         "monto": 85500,
         "productos_con_precio": 9,
@@ -121,16 +136,6 @@
       },
       "Ñuble": {
         "monto": 59700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Arica y Parinacota": {
-        "monto": 89700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Metropolitana": {
-        "monto": 89700,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
@@ -144,12 +149,7 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Valparaíso": {
-        "monto": 101700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Coquimbo": {
+      "Arica y Parinacota": {
         "monto": 89700,
         "productos_con_precio": 9,
         "productos_totales": 13
@@ -228,10 +228,6 @@
       "costo_total": 136918,
       "historial": [
         {
-          "fecha": "2026-09-15",
-          "valor": 137143
-        },
-        {
           "fecha": "2026-09-16",
           "valor": 137143
         },
@@ -585,6 +581,10 @@
         },
         {
           "fecha": "2026-12-14",
+          "valor": 136918
+        },
+        {
+          "fecha": "2026-12-15",
           "valor": 136918
         }
       ]
@@ -610,10 +610,6 @@
       "costo_total": 765324,
       "historial": [
         {
-          "fecha": "2026-09-15",
-          "valor": 766298
-        },
-        {
           "fecha": "2026-09-16",
           "valor": 766298
         },
@@ -967,6 +963,10 @@
         },
         {
           "fecha": "2026-12-14",
+          "valor": 765324
+        },
+        {
+          "fecha": "2026-12-15",
           "valor": 765324
         }
       ]
