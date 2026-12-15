@@ -1,17 +1,17 @@
 {
-  "generado": "2026-12-15T04:18:50.386992+00:00",
+  "generado": "2026-12-15T06:01:25.730430+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41542,
-      "fecha": "2026-12-14T03:00:00.000Z"
+      "valor": 41550.02,
+      "fecha": "2026-12-15T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
       "unidad": "Pesos",
-      "valor": 1031.2,
-      "fecha": "2026-12-14T03:00:00.000Z"
+      "valor": 1030.7,
+      "fecha": "2026-12-15T03:00:00.000Z"
     },
     "utm": {
       "nombre": "Unidad Tributaria Mensual (UTM)",
@@ -114,8 +114,13 @@
       }
     ],
     "costo_por_region": {
-      "Valparaíso": {
-        "monto": 101700,
+      "Maule": {
+        "monto": 86700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Biobío": {
+        "monto": 86670,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
@@ -129,8 +134,13 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Los Lagos": {
-        "monto": 85500,
+      "Valparaíso": {
+        "monto": 101700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Arica y Parinacota": {
+        "monto": 89700,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
@@ -139,18 +149,8 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Biobío": {
-        "monto": 86670,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Maule": {
-        "monto": 86700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Arica y Parinacota": {
-        "monto": 89700,
+      "Los Lagos": {
+        "monto": 85500,
         "productos_con_precio": 9,
         "productos_totales": 13
       }
