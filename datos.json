@@ -1,17 +1,17 @@
 {
-  "generado": "2026-12-16T03:22:55.307716+00:00",
+  "generado": "2026-12-16T04:03:56.779706+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41550.02,
-      "fecha": "2026-12-15T03:00:00.000Z"
+      "valor": 41558.04,
+      "fecha": "2026-12-16T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
       "unidad": "Pesos",
-      "valor": 1030.7,
-      "fecha": "2026-12-15T03:00:00.000Z"
+      "valor": 1023.86,
+      "fecha": "2026-12-16T03:00:00.000Z"
     },
     "utm": {
       "nombre": "Unidad Tributaria Mensual (UTM)",
@@ -114,12 +114,12 @@
       }
     ],
     "costo_por_region": {
-      "Biobío": {
-        "monto": 86670,
+      "Los Lagos": {
+        "monto": 85500,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Metropolitana": {
+      "Arica y Parinacota": {
         "monto": 89700,
         "productos_con_precio": 9,
         "productos_totales": 13
@@ -129,18 +129,13 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Los Lagos": {
-        "monto": 85500,
+      "Biobío": {
+        "monto": 86670,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Coquimbo": {
-        "monto": 89700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Arica y Parinacota": {
-        "monto": 89700,
+      "Ñuble": {
+        "monto": 59700,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
@@ -149,8 +144,13 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Ñuble": {
-        "monto": 59700,
+      "Coquimbo": {
+        "monto": 89700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Metropolitana": {
+        "monto": 89700,
         "productos_con_precio": 9,
         "productos_totales": 13
       }
