@@ -1,17 +1,17 @@
 {
-  "generado": "2026-12-18T00:13:46.881372+00:00",
+  "generado": "2026-12-18T23:16:19.620839+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41566.06,
-      "fecha": "2026-12-17T03:00:00.000Z"
+      "valor": 41574.08,
+      "fecha": "2026-12-18T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
       "unidad": "Pesos",
-      "valor": 1009.79,
-      "fecha": "2026-12-17T03:00:00.000Z"
+      "valor": 1012.7,
+      "fecha": "2026-12-18T03:00:00.000Z"
     },
     "utm": {
       "nombre": "Unidad Tributaria Mensual (UTM)",
@@ -114,28 +114,8 @@
       }
     ],
     "costo_por_region": {
-      "Metropolitana": {
-        "monto": 89700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Valparaíso": {
-        "monto": 101700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
       "Coquimbo": {
         "monto": 89700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Los Lagos": {
-        "monto": 85500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Maule": {
-        "monto": 86700,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
@@ -145,17 +125,37 @@
         "productos_totales": 13
       },
       "Ñuble": {
-        "monto": 59700,
+        "monto": 103500,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Valparaíso": {
+        "monto": 89700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Maule": {
+        "monto": 85500,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
       "Biobío": {
-        "monto": 86670,
+        "monto": 89700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Metropolitana": {
+        "monto": 89700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Los Lagos": {
+        "monto": 74700,
         "productos_con_precio": 9,
         "productos_totales": 13
       }
     },
-    "costo_alimentos": 86171,
+    "costo_alimentos": 89025,
     "productos_con_precio": 9,
     "productos_totales": 13,
     "bencina": {
@@ -225,7 +225,7 @@
       "costo_semana": 14597
     },
     "semanal": {
-      "costo_total": 136918,
+      "costo_total": 139772,
       "historial": [
         {
           "fecha": "2026-09-19",
@@ -585,7 +585,7 @@
         },
         {
           "fecha": "2026-12-18",
-          "valor": 136918
+          "valor": 139772
         }
       ]
     },
@@ -607,7 +607,7 @@
       "costo_semana": 7950
     },
     "mensual": {
-      "costo_total": 765324,
+      "costo_total": 777682,
       "historial": [
         {
           "fecha": "2026-09-19",
@@ -967,7 +967,7 @@
         },
         {
           "fecha": "2026-12-18",
-          "valor": 765324
+          "valor": 777682
         }
       ]
     }
