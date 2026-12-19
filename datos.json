@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19T22:41:13.145625+00:00",
+  "generado": "2026-12-19T23:55:52.219569+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -26,12 +26,7 @@
       "fecha": "2026-10-01T03:00:00.000Z"
     }
   },
-  "tasa_hipotecaria": {
-    "nombre": "Tasa hipotecaria promedio referencial (TIP)",
-    "unidad": "Porcentaje",
-    "valor": 4.52,
-    "fecha": "2026-12-15"
-  },
+  "tasa_hipotecaria": null,
   "kanasta_palanka": {
     "productos": [
       {
@@ -113,50 +108,9 @@
         "unidad": "kg"
       }
     ],
-    "costo_por_region": {
-      "Metropolitana": {
-        "monto": 89700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Ñuble": {
-        "monto": 103500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Valparaíso": {
-        "monto": 89700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Coquimbo": {
-        "monto": 89700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Arica y Parinacota": {
-        "monto": 89700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Biobío": {
-        "monto": 89700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Maule": {
-        "monto": 85500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Los Lagos": {
-        "monto": 74700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      }
-    },
-    "costo_alimentos": 89025,
-    "productos_con_precio": 9,
+    "costo_por_region": {},
+    "costo_alimentos": null,
+    "productos_con_precio": 0,
     "productos_totales": 13,
     "bencina": {
       "litros_semana": 24.0,
@@ -225,7 +179,7 @@
       "costo_semana": 14597
     },
     "semanal": {
-      "costo_total": 139772,
+      "costo_total": null,
       "historial": [
         {
           "fecha": "2026-09-20",
@@ -607,7 +561,7 @@
       "costo_semana": 7950
     },
     "mensual": {
-      "costo_total": 777682,
+      "costo_total": null,
       "historial": [
         {
           "fecha": "2026-09-20",
