@@ -1,17 +1,17 @@
 {
-  "generado": "2026-12-24T01:10:08.786859+00:00",
+  "generado": "2026-12-24T16:05:19.083012+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41614.21,
-      "fecha": "2026-12-23T03:00:00.000Z"
+      "valor": 41622.24,
+      "fecha": "2026-12-24T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
       "unidad": "Pesos",
-      "valor": 1010.87,
-      "fecha": "2026-12-23T03:00:00.000Z"
+      "valor": 1017.05,
+      "fecha": "2026-12-24T03:00:00.000Z"
     },
     "utm": {
       "nombre": "Unidad Tributaria Mensual (UTM)",
@@ -119,13 +119,8 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Los Lagos": {
-        "monto": 74700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Biobío": {
-        "monto": 89700,
+      "Ñuble": {
+        "monto": 103500,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
@@ -134,23 +129,28 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
+      "Metropolitana": {
+        "monto": 89700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Biobío": {
+        "monto": 89700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Los Lagos": {
+        "monto": 74700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
       "Valparaíso": {
         "monto": 89700,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Ñuble": {
-        "monto": 103500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
       "Maule": {
         "monto": 85500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Metropolitana": {
-        "monto": 89700,
         "productos_con_precio": 9,
         "productos_totales": 13
       }
