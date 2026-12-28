@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-27T23:25:18.294978+00:00",
+  "generado": "2026-12-28T00:35:01.628295+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -114,6 +114,11 @@
       }
     ],
     "costo_por_region": {
+      "Los Lagos": {
+        "monto": 74700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
       "Biobío": {
         "monto": 89700,
         "productos_con_precio": 9,
@@ -124,8 +129,8 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Arica y Parinacota": {
-        "monto": 95700,
+      "Maule": {
+        "monto": 85500,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
@@ -134,23 +139,18 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Ñuble": {
-        "monto": 85500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Los Lagos": {
-        "monto": 74700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Maule": {
-        "monto": 85500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
       "Coquimbo": {
         "monto": 89700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Arica y Parinacota": {
+        "monto": 95700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Ñuble": {
+        "monto": 85500,
         "productos_con_precio": 9,
         "productos_totales": 13
       }
@@ -228,10 +228,6 @@
       "costo_total": 138272,
       "historial": [
         {
-          "fecha": "2026-09-28",
-          "valor": 138418
-        },
-        {
           "fecha": "2026-09-29",
           "valor": 138418
         },
@@ -585,6 +581,10 @@
         },
         {
           "fecha": "2026-12-27",
+          "valor": 138272
+        },
+        {
+          "fecha": "2026-12-28",
           "valor": 138272
         }
       ]
@@ -610,10 +610,6 @@
       "costo_total": 771187,
       "historial": [
         {
-          "fecha": "2026-09-28",
-          "valor": 771819
-        },
-        {
           "fecha": "2026-09-29",
           "valor": 771819
         },
@@ -967,6 +963,10 @@
         },
         {
           "fecha": "2026-12-27",
+          "valor": 771187
+        },
+        {
+          "fecha": "2026-12-28",
           "valor": 771187
         }
       ]
