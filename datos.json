@@ -1,17 +1,17 @@
 {
-  "generado": "2026-12-30T01:47:29.870532+00:00",
+  "generado": "2026-12-30T15:43:09.167170+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41662.42,
-      "fecha": "2026-12-29T03:00:00.000Z"
+      "valor": 41670.46,
+      "fecha": "2026-12-30T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
       "unidad": "Pesos",
-      "valor": 1019.27,
-      "fecha": "2026-12-29T03:00:00.000Z"
+      "valor": 1021.95,
+      "fecha": "2026-12-30T03:00:00.000Z"
     },
     "utm": {
       "nombre": "Unidad Tributaria Mensual (UTM)",
@@ -22,8 +22,8 @@
     "tasa_desempleo": {
       "nombre": "Tasa de desempleo",
       "unidad": "Porcentaje",
-      "valor": 9.98,
-      "fecha": "2026-10-01T03:00:00.000Z"
+      "valor": 9.66,
+      "fecha": "2026-11-01T03:00:00.000Z"
     }
   },
   "tasa_hipotecaria": {
@@ -114,6 +114,31 @@
       }
     ],
     "costo_por_region": {
+      "Maule": {
+        "monto": 85500,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Coquimbo": {
+        "monto": 85500,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Los Lagos": {
+        "monto": 85500,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Arica y Parinacota": {
+        "monto": 89700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Metropolitana": {
+        "monto": 86700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
       "Ñuble": {
         "monto": 85500,
         "productos_con_precio": 9,
@@ -126,31 +151,6 @@
       },
       "Biobío": {
         "monto": 86970,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Coquimbo": {
-        "monto": 85500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Arica y Parinacota": {
-        "monto": 89700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Los Lagos": {
-        "monto": 85500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Maule": {
-        "monto": 85500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Metropolitana": {
-        "monto": 86700,
         "productos_con_precio": 9,
         "productos_totales": 13
       }
