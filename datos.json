@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T16:49:01.814464+00:00",
+  "generado": "2026-12-31T00:46:20.397356+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -119,8 +119,8 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Valparaíso": {
-        "monto": 89670,
+      "Ñuble": {
+        "monto": 85500,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
@@ -129,7 +129,7 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Ñuble": {
+      "Coquimbo": {
         "monto": 85500,
         "productos_con_precio": 9,
         "productos_totales": 13
@@ -139,8 +139,8 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Coquimbo": {
-        "monto": 85500,
+      "Valparaíso": {
+        "monto": 89670,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
@@ -228,10 +228,6 @@
       "costo_total": 137627,
       "historial": [
         {
-          "fecha": "2026-10-01",
-          "valor": 138418
-        },
-        {
           "fecha": "2026-10-02",
           "valor": 140668
         },
@@ -585,6 +581,10 @@
         },
         {
           "fecha": "2026-12-30",
+          "valor": 137627
+        },
+        {
+          "fecha": "2026-12-31",
           "valor": 137627
         }
       ]
@@ -610,10 +610,6 @@
       "costo_total": 768394,
       "historial": [
         {
-          "fecha": "2026-10-01",
-          "valor": 771819
-        },
-        {
           "fecha": "2026-10-02",
           "valor": 781561
         },
@@ -967,6 +963,10 @@
         },
         {
           "fecha": "2026-12-30",
+          "valor": 768394
+        },
+        {
+          "fecha": "2026-12-31",
           "valor": 768394
         }
       ]
