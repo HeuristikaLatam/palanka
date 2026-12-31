@@ -1,11 +1,11 @@
 {
-  "generado": "2026-12-31T01:31:18.659456+00:00",
+  "generado": "2026-12-31T15:55:32.497220+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41670.46,
-      "fecha": "2026-12-30T03:00:00.000Z"
+      "valor": 41678.5,
+      "fecha": "2026-12-31T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
@@ -119,17 +119,7 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Valparaíso": {
-        "monto": 89670,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Los Lagos": {
-        "monto": 85500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Ñuble": {
+      "Coquimbo": {
         "monto": 85500,
         "productos_con_precio": 9,
         "productos_totales": 13
@@ -139,18 +129,28 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
+      "Arica y Parinacota": {
+        "monto": 89700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Ñuble": {
+        "monto": 85500,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Los Lagos": {
+        "monto": 85500,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
       "Metropolitana": {
         "monto": 86700,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Coquimbo": {
-        "monto": 85500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Arica y Parinacota": {
-        "monto": 89700,
+      "Valparaíso": {
+        "monto": 89670,
         "productos_con_precio": 9,
         "productos_totales": 13
       }
