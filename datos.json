@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-01T01:03:34.344210+00:00",
+  "generado": "2027-01-01T01:49:05.029657+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -109,12 +109,22 @@
       }
     ],
     "costo_por_region": {
-      "Biobío": {
-        "monto": 86970,
+      "Maule": {
+        "monto": 85500,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Ñuble": {
+      "Coquimbo": {
+        "monto": 85500,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Metropolitana": {
+        "monto": 86700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Los Lagos": {
         "monto": 85500,
         "productos_con_precio": 9,
         "productos_totales": 13
@@ -129,23 +139,13 @@
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Maule": {
+      "Ñuble": {
         "monto": 85500,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
-      "Los Lagos": {
-        "monto": 85500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Coquimbo": {
-        "monto": 85500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Metropolitana": {
-        "monto": 86700,
+      "Biobío": {
+        "monto": 86970,
         "productos_con_precio": 9,
         "productos_totales": 13
       }
