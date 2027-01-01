@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T16:58:19.958543+00:00",
+  "generado": "2027-01-01T01:03:34.344210+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
@@ -26,12 +26,7 @@
       "fecha": "2026-11-01T03:00:00.000Z"
     }
   },
-  "tasa_hipotecaria": {
-    "nombre": "Tasa hipotecaria promedio referencial (TIP)",
-    "unidad": "Porcentaje",
-    "valor": 4.52,
-    "fecha": "2026-12-15"
-  },
+  "tasa_hipotecaria": null,
   "kanasta_palanka": {
     "productos": [
       {
@@ -114,33 +109,8 @@
       }
     ],
     "costo_por_region": {
-      "Los Lagos": {
-        "monto": 85500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Metropolitana": {
-        "monto": 86700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Coquimbo": {
-        "monto": 85500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Arica y Parinacota": {
-        "monto": 89700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
       "Biobío": {
         "monto": 86970,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Maule": {
-        "monto": 85500,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
@@ -151,6 +121,31 @@
       },
       "Valparaíso": {
         "monto": 89670,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Arica y Parinacota": {
+        "monto": 89700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Maule": {
+        "monto": 85500,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Los Lagos": {
+        "monto": 85500,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Coquimbo": {
+        "monto": 85500,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Metropolitana": {
+        "monto": 86700,
         "productos_con_precio": 9,
         "productos_totales": 13
       }
@@ -228,10 +223,6 @@
       "costo_total": 137627,
       "historial": [
         {
-          "fecha": "2026-10-02",
-          "valor": 140668
-        },
-        {
           "fecha": "2026-10-03",
           "valor": 140668
         },
@@ -585,6 +576,10 @@
         },
         {
           "fecha": "2026-12-31",
+          "valor": 137627
+        },
+        {
+          "fecha": "2027-01-01",
           "valor": 137627
         }
       ]
@@ -610,10 +605,6 @@
       "costo_total": 768394,
       "historial": [
         {
-          "fecha": "2026-10-02",
-          "valor": 781561
-        },
-        {
           "fecha": "2026-10-03",
           "valor": 781561
         },
@@ -967,6 +958,10 @@
         },
         {
           "fecha": "2026-12-31",
+          "valor": 768394
+        },
+        {
+          "fecha": "2027-01-01",
           "valor": 768394
         }
       ]
