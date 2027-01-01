@@ -1,11 +1,11 @@
 {
-  "generado": "2027-01-01T01:49:05.029657+00:00",
+  "generado": "2027-01-01T16:17:26.823309+00:00",
   "macro": {
     "uf": {
       "nombre": "Unidad de fomento (UF)",
       "unidad": "Pesos",
-      "valor": 41678.5,
-      "fecha": "2026-12-31T03:00:00.000Z"
+      "valor": 41686.55,
+      "fecha": "2027-01-01T03:00:00.000Z"
     },
     "dolar": {
       "nombre": "Dólar observado",
@@ -16,8 +16,8 @@
     "utm": {
       "nombre": "Unidad Tributaria Mensual (UTM)",
       "unidad": "Pesos",
-      "valor": 72802,
-      "fecha": "2026-12-01T03:00:00.000Z"
+      "valor": 73239,
+      "fecha": "2027-01-01T03:00:00.000Z"
     },
     "tasa_desempleo": {
       "nombre": "Tasa de desempleo",
@@ -109,48 +109,48 @@
       }
     ],
     "costo_por_region": {
-      "Maule": {
-        "monto": 85500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Coquimbo": {
-        "monto": 85500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Metropolitana": {
-        "monto": 86700,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Los Lagos": {
-        "monto": 85500,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
-      "Valparaíso": {
-        "monto": 89670,
-        "productos_con_precio": 9,
-        "productos_totales": 13
-      },
       "Arica y Parinacota": {
         "monto": 89700,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
       "Ñuble": {
-        "monto": 85500,
+        "monto": 103500,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Maule": {
+        "monto": 62700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Coquimbo": {
+        "monto": 89700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Los Lagos": {
+        "monto": 74700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Valparaíso": {
+        "monto": 89700,
         "productos_con_precio": 9,
         "productos_totales": 13
       },
       "Biobío": {
-        "monto": 86970,
+        "monto": 89700,
+        "productos_con_precio": 9,
+        "productos_totales": 13
+      },
+      "Metropolitana": {
+        "monto": 89700,
         "productos_con_precio": 9,
         "productos_totales": 13
       }
     },
-    "costo_alimentos": 86880,
+    "costo_alimentos": 86175,
     "productos_con_precio": 9,
     "productos_totales": 13,
     "bencina": {
@@ -220,7 +220,7 @@
       "costo_semana": 14597
     },
     "semanal": {
-      "costo_total": 137627,
+      "costo_total": 136922,
       "historial": [
         {
           "fecha": "2026-10-03",
@@ -580,7 +580,7 @@
         },
         {
           "fecha": "2027-01-01",
-          "valor": 137627
+          "valor": 136922
         }
       ]
     },
@@ -602,7 +602,7 @@
       "costo_semana": 7950
     },
     "mensual": {
-      "costo_total": 768394,
+      "costo_total": 765341,
       "historial": [
         {
           "fecha": "2026-10-03",
@@ -962,7 +962,7 @@
         },
         {
           "fecha": "2027-01-01",
-          "valor": 768394
+          "valor": 765341
         }
       ]
     }
